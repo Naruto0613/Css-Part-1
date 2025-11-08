@@ -1,0 +1,68 @@
+<div class="container">
+  <div class="card">1</div>
+  <div class="card">2</div>
+  <div class="card">3</div>
+  <div class="card">4</div>
+</div>
+
+==========
+
+body {
+  margin: 0;
+  background-color: #f8f9fa;
+}
+
+.container {
+  width: 400px;
+  height: 400px;
+  background-color: gray;
+  padding: 20px;
+}
+
+.card {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  text-align: center;
+}
+
+==========
+
+Who is Gryffindor’s house ghost?
+Answer: Nearly Headless Nick
+
+==========
+
+<div class="card">
+    <input type="checkbox" id="card2" hidden />
+    <div class="content">
+        <p class="question">What is Voldemort’s real name?</p>
+        <p class="answer">Answer: Tom Marvolo Riddle</p>
+    </div>
+    <label for="card2">🪄Revelio</label>
+</div>
+
+<div class="card">
+    <input type="checkbox" id="card3" hidden />
+    <div class="content">
+        <p class="question">
+            What quality does Ravenclaw value most?
+        </p>
+        <p class="answer">Answer: Intelligence</p>
+    </div>
+    <label for="card3">🪄Revelio</label>
+</div>
+
+<div class="card">
+    <input type="checkbox" id="card4" hidden />
+    <div class="content">
+        <p class="question">
+            Who represented Hufflepuff for Triwizard champion?
+        </p>
+        <p class="answer">Answer: Cedric Diggory</p>
+    </div>
+    <label for="card4">🪄Revelio</label>
+</div>
+
+
+
